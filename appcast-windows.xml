@@ -1,0 +1,12 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<rss version="2.0" xmlns:sparkle="http://www.andymatuschak.org/xml-namespaces/sparkle">
+  <channel>
+    <title>Schedule Assist (Windows)</title>
+    <item>
+      <title>Version 1.0.0 (11)</title>
+      <sparkle:version>1.0.0+11</sparkle:version>
+      <pubDate>Thu, 03 Dec 2026 21:36:24 +0000</pubDate>
+      <enclosure url="https://taimiralain.github.io/app-updates/schedule_assist-1.0.0-11-windows-x64-setup.exe" length="12274085" type="application/octet-stream" sparkle:os="windows" sparkle:installerArguments="/SILENT /SP- /SUPPRESSMSGBOXES /NORESTART" sparkle:edSignature="oug1NngplD1kShPZOChmsH3b19OYk7mo0dt+u4Z8OhfP3mQznVcKTOgyb1xT+dkLdzVvvRVfTGp7hSQNOgxsDA=="/>
+    </item>
+  </channel>
+</rss>

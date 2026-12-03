@@ -1,0 +1,14 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<rss version="2.0" xmlns:sparkle="http://www.andymatuschak.org/xml-namespaces/sparkle">
+  <channel>
+    <title>Schedule Assist (macOS)</title>
+    <item>
+      <title>Version 1.0.0 (11)</title>
+      <sparkle:version>11</sparkle:version>
+      <sparkle:shortVersionString>1.0.0</sparkle:shortVersionString>
+      <sparkle:minimumSystemVersion>12.0</sparkle:minimumSystemVersion>
+      <pubDate>Thu, 03 Dec 2026 21:36:24 +0000</pubDate>
+      <enclosure url="https://taimiralain.github.io/app-updates/schedule_assist-1.0.0-11-macos.zip" length="20441719" type="application/octet-stream" sparkle:edSignature="UirnzNd0ib3RmZ5xLSE8KMjhRXRNC2WkOC9gzmlHiDJg+nyuaRVZcWjFejOCwp6BZa8klTOkUEGv3l5NDr+tBg=="/>
+    </item>
+  </channel>
+</rss>
